@@ -1,0 +1,13 @@
+{
+  "itemGroup.ccsensory": "Example Mod Tab",
+  "block.ccsensory.example_block": "Example Block",
+  "item.ccsensory.example_item": "Example Item",
+
+  "ccsensory.configuration.title": "CC: Sensory Configs",
+  "ccsensory.configuration.section.ccsensory.common.toml": "CC: Sensory Configs",
+  "ccsensory.configuration.section.ccsensory.common.toml.title": "CC: Sensory Configs",
+  "ccsensory.configuration.items": "Item List",
+  "ccsensory.configuration.logDirtBlock": "Log Dirt Block",
+  "ccsensory.configuration.magicNumberIntroduction": "Magic Number Text",
+  "ccsensory.configuration.magicNumber": "Magic Number"
+}
